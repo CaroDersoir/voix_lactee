@@ -1,7 +1,8 @@
 ---
 title: Concerts de Nöeeeeel
 date: 2027-01-31
-description: "Concerts 17, 24 et 31 janvier !\nCe seront des dimanches soirs, l'heure et les lieux sont encore à définir."
+time: "17:30"
+description: "Concerts 24 et 31 janvier 2027 !\nCe seront des dimanches soirs, respectivement à Vaiges ou Saint Suzanne, et à Château Gontier, à 15h pour la repet et 17h30 pour le concert."
 type: autre
 chef_choeur: Annaëlle
 program_autre_0_pdf: uploads/viens-esprit-saint.pdf
