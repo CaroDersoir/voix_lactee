@@ -14,4 +14,6 @@ program_autre_5_pdf: uploads/hymne-des-cherubins.pdf
 program_autre_6_pdf: uploads/viens-parmis-nous.pdf
 program_autre_7_pdf: uploads/cantique-de-simeon.pdf
 program_autre_8_pdf: uploads/au-plus-haut-de-mon-ame.pdf
+program_autre_9_pdf: uploads/mendiez.pdf
+program_autre_10_pdf: uploads/transformation.pdf
 ---
