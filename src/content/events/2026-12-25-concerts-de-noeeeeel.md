@@ -12,4 +12,5 @@ program_autre_4_pdf: uploads/la-voix-du-bien-aime.pdf
 program_autre_5_pdf: uploads/hymne-des-cherubins.pdf
 program_autre_6_pdf: uploads/viens-parmis-nous.pdf
 program_autre_7_pdf: uploads/cantique-de-simeon.pdf
+program_autre_8_pdf: uploads/au-plus-haut-de-mon-ame.pdf
 ---
